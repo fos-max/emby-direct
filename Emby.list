@@ -1,6 +1,4 @@
 # Emby 直连分流规则（Quantumult X）
-# 用法：把需要直连的 Emby 地址写在这里，一行一条
-# 域名用 host-suffix，IP 用 ip-cidr
-# 例如：
-# host-suffix, emby.example.com, direct
-# ip-cidr, 192.168.1.100/32, direct
+# 域名用 host-suffix，IP 用 ip-cidr，一行一条
+host-suffix, yuchu.tv, direct
+host-suffix, ea139.aytplus.top, direct
